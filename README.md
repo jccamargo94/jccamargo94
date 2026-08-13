@@ -29,9 +29,6 @@ Open-source and selected work — most are energy / optimization focused, a coup
 | [**gridforge**](https://github.com/jccamargo94/gridforge) | Open unit-commitment / dispatch model for the Colombian power market — built and benchmarked against published XM data, with BESS scenarios. | Python · Pyomo · FastAPI · Next.js |
 | [**colombian-grid**](https://github.com/jccamargo94/colombian-grid) | Python package to query and process Colombian energy-market data (XM + Paratec) — async/sync clients, auto-chunking, pandas output. Published on PyPI. | Python · asyncio · pandas · Pydantic · MkDocs |
 | **WFM-MVP** *(private)* | Workforce field-management platform for Distribution System Operators — AI-assisted real-time crew dispatch, tactical shift planning, and strategic capacity simulation. | FastAPI · PostGIS · Redis · Timefold (Java) · React |
-| [**thori-docs**](https://github.com/jccamargo94/thori-docs) | Product documentation site for the Thori dispatch platform — structured YAML as single source of truth, generated table pages. | VitePress · TypeScript · GitHub Pages |
-| [**lilo-test**](https://github.com/jccamargo94/lilo-test) | Interview challenge: parallel combinatorial optimization over CSV rows + NYC taxi unit-economics analysis with ElasticNet. | Python · uv · scikit-learn |
-| [**informe-luminarias**](https://github.com/jccamargo94/informe-luminarias) | Interactive report of telemanaged public lighting across Medellín. | HTML |
 
 > I also keep a few forks (XM tooling, Odoo) for reference and contribution — find everything under my [repositories tab](https://github.com/jccamargo94?tab=repositories).
 
